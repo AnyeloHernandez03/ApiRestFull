@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\App\\APLICACIONES\\APIRest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{30F5EFA4-8337-4625-875C-FD4ED6839346}|APIRest\\APIRest.csproj|c:\\app\\aplicaciones\\apirest\\apirest\\autenticacion\\basicauthenticationhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F5EFA4-8337-4625-875C-FD4ED6839346}|APIRest\\APIRest.csproj|solutionrelative:apirest\\autenticacion\\basicauthenticationhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F5EFA4-8337-4625-875C-FD4ED6839346}|APIRest\\APIRest.csproj|c:\\app\\aplicaciones\\apirest\\apirest\\controllers\\generartokencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F5EFA4-8337-4625-875C-FD4ED6839346}|APIRest\\APIRest.csproj|solutionrelative:apirest\\controllers\\generartokencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D5F9435-4F1B-4F45-B09B-807A681505A9}|Aplicacion\\Aplicacion.csproj|c:\\app\\aplicaciones\\apirest\\aplicacion\\modeloservice\\respuestatoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D5F9435-4F1B-4F45-B09B-807A681505A9}|Aplicacion\\Aplicacion.csproj|solutionrelative:aplicacion\\modeloservice\\respuestatoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37B77CD6-E885-4BA3-8421-34DD1C08C9D4}|Infraestructura\\Infraestructura.csproj|c:\\app\\aplicaciones\\apirest\\infraestructura\\servicios\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37B77CD6-E885-4BA3-8421-34DD1C08C9D4}|Infraestructura\\Infraestructura.csproj|solutionrelative:infraestructura\\servicios\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F5EFA4-8337-4625-875C-FD4ED6839346}|APIRest\\APIRest.csproj|c:\\app\\aplicaciones\\apirest\\apirest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F5EFA4-8337-4625-875C-FD4ED6839346}|APIRest\\APIRest.csproj|solutionrelative:apirest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F5EFA4-8337-4625-875C-FD4ED6839346}|APIRest\\APIRest.csproj|c:\\app\\aplicaciones\\apirest\\apirest\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{30F5EFA4-8337-4625-875C-FD4ED6839346}|APIRest\\APIRest.csproj|solutionrelative:apirest\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D5F9435-4F1B-4F45-B09B-807A681505A9}|Aplicacion\\Aplicacion.csproj|c:\\app\\aplicaciones\\apirest\\aplicacion\\interfaceservice\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D5F9435-4F1B-4F45-B09B-807A681505A9}|Aplicacion\\Aplicacion.csproj|solutionrelative:aplicacion\\interfaceservice\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D5F9435-4F1B-4F45-B09B-807A681505A9}|Aplicacion\\Aplicacion.csproj|c:\\app\\aplicaciones\\apirest\\aplicacion\\autenticacion\\validarcredenciales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D5F9435-4F1B-4F45-B09B-807A681505A9}|Aplicacion\\Aplicacion.csproj|solutionrelative:aplicacion\\autenticacion\\validarcredenciales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D5F9435-4F1B-4F45-B09B-807A681505A9}|Aplicacion\\Aplicacion.csproj|c:\\app\\aplicaciones\\apirest\\aplicacion\\modeloservice\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D5F9435-4F1B-4F45-B09B-807A681505A9}|Aplicacion\\Aplicacion.csproj|solutionrelative:aplicacion\\modeloservice\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F5EFA4-8337-4625-875C-FD4ED6839346}|APIRest\\APIRest.csproj|c:\\app\\aplicaciones\\apirest\\apirest\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{30F5EFA4-8337-4625-875C-FD4ED6839346}|APIRest\\APIRest.csproj|solutionrelative:apirest\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D5F9435-4F1B-4F45-B09B-807A681505A9}|Aplicacion\\Aplicacion.csproj|c:\\app\\aplicaciones\\apirest\\aplicacion\\aplicacion.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6D5F9435-4F1B-4F45-B09B-807A681505A9}|Aplicacion\\Aplicacion.csproj|solutionrelative:aplicacion\\aplicacion.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\App\\APLICACIONES\\APIRest\\APIRest\\appsettings.json",
+              "RelativeDocumentMoniker": "APIRest\\appsettings.json",
+              "ToolTip": "C:\\App\\APLICACIONES\\APIRest\\APIRest\\appsettings.json",
+              "RelativeToolTip": "APIRest\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-08T16:34:21.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BasicAuthenticationHandler.cs",
+              "DocumentMoniker": "C:\\App\\APLICACIONES\\APIRest\\APIRest\\Autenticacion\\BasicAuthenticationHandler.cs",
+              "RelativeDocumentMoniker": "APIRest\\Autenticacion\\BasicAuthenticationHandler.cs",
+              "ToolTip": "C:\\App\\APLICACIONES\\APIRest\\APIRest\\Autenticacion\\BasicAuthenticationHandler.cs",
+              "RelativeToolTip": "APIRest\\Autenticacion\\BasicAuthenticationHandler.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAowDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T15:07:16.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\App\\APLICACIONES\\APIRest\\APIRest\\Program.cs",
+              "RelativeDocumentMoniker": "APIRest\\Program.cs",
+              "ToolTip": "C:\\App\\APLICACIONES\\APIRest\\APIRest\\Program.cs",
+              "RelativeToolTip": "APIRest\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T14:30:19.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ITokenService.cs",
+              "DocumentMoniker": "C:\\App\\APLICACIONES\\APIRest\\Aplicacion\\InterfaceService\\ITokenService.cs",
+              "RelativeDocumentMoniker": "Aplicacion\\InterfaceService\\ITokenService.cs",
+              "ToolTip": "C:\\App\\APLICACIONES\\APIRest\\Aplicacion\\InterfaceService\\ITokenService.cs",
+              "RelativeToolTip": "Aplicacion\\InterfaceService\\ITokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T14:28:13.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GenerarTokenController.cs",
+              "DocumentMoniker": "C:\\App\\APLICACIONES\\APIRest\\APIRest\\Controllers\\GenerarTokenController.cs",
+              "RelativeDocumentMoniker": "APIRest\\Controllers\\GenerarTokenController.cs",
+              "ToolTip": "C:\\App\\APLICACIONES\\APIRest\\APIRest\\Controllers\\GenerarTokenController.cs",
+              "RelativeToolTip": "APIRest\\Controllers\\GenerarTokenController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T14:17:54.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ValidarCredenciales.cs",
+              "DocumentMoniker": "C:\\App\\APLICACIONES\\APIRest\\Aplicacion\\Autenticacion\\ValidarCredenciales.cs",
+              "RelativeDocumentMoniker": "Aplicacion\\Autenticacion\\ValidarCredenciales.cs",
+              "ToolTip": "C:\\App\\APLICACIONES\\APIRest\\Aplicacion\\Autenticacion\\ValidarCredenciales.cs",
+              "RelativeToolTip": "Aplicacion\\Autenticacion\\ValidarCredenciales.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T02:10:53.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RespuestaToken.cs",
+              "DocumentMoniker": "C:\\App\\APLICACIONES\\APIRest\\Aplicacion\\ModeloService\\RespuestaToken.cs",
+              "RelativeDocumentMoniker": "Aplicacion\\ModeloService\\RespuestaToken.cs",
+              "ToolTip": "C:\\App\\APLICACIONES\\APIRest\\Aplicacion\\ModeloService\\RespuestaToken.cs",
+              "RelativeToolTip": "Aplicacion\\ModeloService\\RespuestaToken.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T00:13:14.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Aplicacion.csproj",
+              "DocumentMoniker": "C:\\App\\APLICACIONES\\APIRest\\Aplicacion\\Aplicacion.csproj",
+              "RelativeDocumentMoniker": "Aplicacion\\Aplicacion.csproj",
+              "ToolTip": "C:\\App\\APLICACIONES\\APIRest\\Aplicacion\\Aplicacion.csproj",
+              "RelativeToolTip": "Aplicacion\\Aplicacion.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-06T23:55:51.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\App\\APLICACIONES\\APIRest\\Infraestructura\\Servicios\\TokenService.cs",
+              "RelativeDocumentMoniker": "Infraestructura\\Servicios\\TokenService.cs",
+              "ToolTip": "C:\\App\\APLICACIONES\\APIRest\\Infraestructura\\Servicios\\TokenService.cs",
+              "RelativeToolTip": "Infraestructura\\Servicios\\TokenService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwDMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T23:38:03.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "JwtSettings.cs",
+              "DocumentMoniker": "C:\\App\\APLICACIONES\\APIRest\\Aplicacion\\ModeloService\\JwtSettings.cs",
+              "RelativeDocumentMoniker": "Aplicacion\\ModeloService\\JwtSettings.cs",
+              "ToolTip": "C:\\App\\APLICACIONES\\APIRest\\Aplicacion\\ModeloService\\JwtSettings.cs",
+              "RelativeToolTip": "Aplicacion\\ModeloService\\JwtSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T23:56:06.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\App\\APLICACIONES\\APIRest\\APIRest\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "APIRest\\appsettings.Development.json",
+              "ToolTip": "C:\\App\\APLICACIONES\\APIRest\\APIRest\\appsettings.Development.json",
+              "RelativeToolTip": "APIRest\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-08T16:36:45.543Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

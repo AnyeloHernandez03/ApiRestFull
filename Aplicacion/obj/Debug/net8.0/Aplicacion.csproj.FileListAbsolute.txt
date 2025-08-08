@@ -1,0 +1,11 @@
+C:\App\APLICACIONES\APIRest\Aplicacion\bin\Debug\net8.0\Aplicacion.deps.json
+C:\App\APLICACIONES\APIRest\Aplicacion\bin\Debug\net8.0\Aplicacion.dll
+C:\App\APLICACIONES\APIRest\Aplicacion\bin\Debug\net8.0\Aplicacion.pdb
+C:\App\APLICACIONES\APIRest\Aplicacion\obj\Debug\net8.0\Aplicacion.GeneratedMSBuildEditorConfig.editorconfig
+C:\App\APLICACIONES\APIRest\Aplicacion\obj\Debug\net8.0\Aplicacion.AssemblyInfoInputs.cache
+C:\App\APLICACIONES\APIRest\Aplicacion\obj\Debug\net8.0\Aplicacion.AssemblyInfo.cs
+C:\App\APLICACIONES\APIRest\Aplicacion\obj\Debug\net8.0\Aplicacion.csproj.CoreCompileInputs.cache
+C:\App\APLICACIONES\APIRest\Aplicacion\obj\Debug\net8.0\Aplicacion.dll
+C:\App\APLICACIONES\APIRest\Aplicacion\obj\Debug\net8.0\refint\Aplicacion.dll
+C:\App\APLICACIONES\APIRest\Aplicacion\obj\Debug\net8.0\Aplicacion.pdb
+C:\App\APLICACIONES\APIRest\Aplicacion\obj\Debug\net8.0\ref\Aplicacion.dll

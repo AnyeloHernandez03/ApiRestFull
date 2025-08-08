@@ -1,0 +1,15 @@
+C:\App\APLICACIONES\APIRest\Infraestructura\bin\Debug\net8.0\Infraestructura.deps.json
+C:\App\APLICACIONES\APIRest\Infraestructura\bin\Debug\net8.0\Infraestructura.dll
+C:\App\APLICACIONES\APIRest\Infraestructura\bin\Debug\net8.0\Infraestructura.pdb
+C:\App\APLICACIONES\APIRest\Infraestructura\bin\Debug\net8.0\Aplicacion.dll
+C:\App\APLICACIONES\APIRest\Infraestructura\bin\Debug\net8.0\Aplicacion.pdb
+C:\App\APLICACIONES\APIRest\Infraestructura\obj\Debug\net8.0\Infraestructura.csproj.AssemblyReference.cache
+C:\App\APLICACIONES\APIRest\Infraestructura\obj\Debug\net8.0\Infraestructura.GeneratedMSBuildEditorConfig.editorconfig
+C:\App\APLICACIONES\APIRest\Infraestructura\obj\Debug\net8.0\Infraestructura.AssemblyInfoInputs.cache
+C:\App\APLICACIONES\APIRest\Infraestructura\obj\Debug\net8.0\Infraestructura.AssemblyInfo.cs
+C:\App\APLICACIONES\APIRest\Infraestructura\obj\Debug\net8.0\Infraestructura.csproj.CoreCompileInputs.cache
+C:\App\APLICACIONES\APIRest\Infraestructura\obj\Debug\net8.0\Infraest.8F2C356E.Up2Date
+C:\App\APLICACIONES\APIRest\Infraestructura\obj\Debug\net8.0\Infraestructura.dll
+C:\App\APLICACIONES\APIRest\Infraestructura\obj\Debug\net8.0\refint\Infraestructura.dll
+C:\App\APLICACIONES\APIRest\Infraestructura\obj\Debug\net8.0\Infraestructura.pdb
+C:\App\APLICACIONES\APIRest\Infraestructura\obj\Debug\net8.0\ref\Infraestructura.dll
